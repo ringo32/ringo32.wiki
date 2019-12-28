@@ -3,5 +3,17 @@
 Network issues help list.
 
 
-== dhcpcd ip4 error fix ==
+=== dhcpcd ip4 error fix ===
+
+Hello. If you have some connection troubles with NetworkManager 1.22.2, it is a known issue.
+
+To fix it - until a new major version is released - you have to modify /etc/NetworkManager/NetworkManager.conf add this:
+
+:[main] 
+:dhcp=dhcpcd
+
+
+as follow link under
+
 [https://forum.endeavouros.com/t/workaround-how-to-fix-connection-bug-within-networkmanager-1-22-2/2820 dhcpcd-error1]
+[https://bugs.archlinux.org/task/64880 bug-report]
